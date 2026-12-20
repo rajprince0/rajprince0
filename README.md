@@ -179,7 +179,7 @@ knowledge is one of the best ways to strengthen the technology community.
 
 [![Website](https://img.shields.io/badge/Business_Central_With_Raj-Visit_My_Blog-00897B?style=for-the-badge)](https://businesscentralwithraj.com/)
 
-[![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-View_Profile-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/users/rajeshgan-0997/)
+[![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-View_Profile-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/users/rajeshgan-0997/transcript)
 
 [![GitHub](https://img.shields.io/badge/GitHub-rajprince0-181717?style=for-the-badge&logo=github)](https://github.com/rajprince0)
 
