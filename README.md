@@ -38,6 +38,7 @@ automation, reporting and operational efficiency.
 | Dynamics 365 Business Central Developer Associate | MB-820 |
 | Power Platform Developer Associate | AB-400 |
 | Intelligent Applications Builder Associate | AB-410 |
+| Fabric Analytics Engineer Associate | DP-600 |
 | Power BI Data Analyst Associate | PL-300 |
 | Microsoft Power Platform Fundamentals | PL-900 |
 | Microsoft Azure Fundamentals | AZ-900 |
